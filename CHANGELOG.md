@@ -23,6 +23,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The README sent vulnerability reports to `opensource@simtabi.com`, the community inbox. It now names
+  `security@simtabi.com`, the dedicated disclosure address.
 - **`expect()->toHaveBit()` now asserts the case is `Bitwise` before consulting the mask.** A
   `UnitEnum` that does not implement the contract carries no `#[Bit]` attribute and can never be
   in a `Bitmask`, so the expectation should fail rather than reach `Bitmask::has()` with a case
