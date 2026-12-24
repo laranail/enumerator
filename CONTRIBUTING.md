@@ -54,7 +54,7 @@ gate.
 
 ## Reporting security issues
 
-Do not file a public issue. Email `opensource@simtabi.com` per
+Do not file a public issue. Email `security@simtabi.com` per
 [`SECURITY.md`](SECURITY.md).
 
 ## Code of conduct
