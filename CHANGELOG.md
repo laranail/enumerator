@@ -7,11 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2027-01-05
 
 ### Changed
 
+- The package's author address is now the community inbox, `opensource@simtabi.com`.
+- The issue form's security link now goes to `security@simtabi.com`, the disclosure address.
 - The migration creates its tables only when they are missing, so running it twice, or on a database that
   already has them, is safe. File names are unchanged, so nothing runs again.
+
+### Fixed
+
+- The README sent vulnerability reports to `opensource@simtabi.com`, the community inbox. It now names
+  `security@simtabi.com`, the dedicated disclosure address.
+
+## [0.1.0] - 2026-08-15
+
 ### Added
 
 - **Views and translations also answer to `laranail/enumerator::`**, the composer package name,
@@ -23,8 +34,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- The README sent vulnerability reports to `opensource@simtabi.com`, the community inbox. It now names
-  `security@simtabi.com`, the dedicated disclosure address.
 - **`expect()->toHaveBit()` now asserts the case is `Bitwise` before consulting the mask.** A
   `UnitEnum` that does not implement the contract carries no `#[Bit]` attribute and can never be
   in a `Bitmask`, so the expectation should fail rather than reach `Bitmask::has()` with a case
@@ -45,8 +54,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   bare `enumerator.transitioned`) — browser event names share one global namespace, and a bare
   slug is a silent collision with any sibling. JS listeners update one string:
   `Livewire.on('laranail-enumerator.transitioned', …)`.
-
-## [0.1.0] - 2026-08-15
 
 ### Removed
 
@@ -168,4 +175,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Initial public release.
 
-[Unreleased]: https://github.com/laranail/enumerator/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/laranail/enumerator/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/laranail/enumerator/compare/v0.1.0...v0.1.1
